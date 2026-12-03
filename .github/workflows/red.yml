@@ -1,0 +1,10 @@
+name: red
+on: push
+permissions: {}
+jobs:
+  red:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error file=src/lib.rs,line=1::fixture failure"
+          exit 1
